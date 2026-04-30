@@ -1,0 +1,91 @@
+.footer {
+  background: #08091F;
+  padding: 56px 20px 24px;
+}
+.inner { max-width: var(--container); margin: 0 auto; }
+
+.top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.brand p {
+  font-size: 0.83rem;
+  color: rgba(255,255,255,0.38);
+  line-height: 1.8;
+  margin-top: 14px;
+  max-width: 280px;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+.contact a {
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.5);
+  transition: color 0.2s;
+}
+.contact a:hover { color: #E91E8C; }
+
+.logoRow { display: flex; align-items: center; gap: 10px; }
+.logoText { display: flex; flex-direction: column; line-height: 1.05; }
+.logoTop {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 1.05rem;
+  color: #6B8EFF;
+  letter-spacing: 0.06em;
+}
+.logoBottom {
+  font-family: 'Nunito', sans-serif;
+  font-weight: 900;
+  font-size: 1.05rem;
+  color: #E91E8C;
+  letter-spacing: 0.06em;
+}
+
+.col h4 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.28);
+  margin-bottom: 18px;
+}
+.col ul { list-style: none; }
+.col ul li { margin-bottom: 10px; }
+.col ul li a {
+  font-size: 0.83rem;
+  color: rgba(255,255,255,0.48);
+  transition: color 0.2s;
+}
+.col ul li a:hover { color: #E91E8C; }
+
+.bottom {
+  border-top: 1px solid rgba(255,255,255,0.06);
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.bottom > p { font-size: 0.75rem; color: rgba(255,255,255,0.22); }
+.bottomLinks {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.bottomLinks a { font-size: 0.75rem; color: rgba(255,255,255,0.22); transition: color 0.2s; }
+.bottomLinks a:hover { color: rgba(255,255,255,0.5); }
+.serving { font-size: 0.72rem; color: rgba(255,255,255,0.15); margin-top: 4px; }
+
+@media (max-width: 900px) {
+  .top { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .top { grid-template-columns: 1fr; }
+}
